@@ -323,6 +323,19 @@ public class ModBlocks {
             new LampBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.COW_BELL).lightLevel(LampBlock::getLight)
                     .strength(1.2F).sound(SoundType.CALCITE)));
 
+    public static final Block QUARTZITE = registerBlock("quartzite", properties ->
+            new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.COW_BELL)
+                    .requiresCorrectToolForDrops().strength(0.7F).sound(SoundType.NETHER_ORE)));
+    public static final Block QUARTZITE_STAIRS = registerBlock("quartzite_stairs", properties ->
+            new StairBlock(QUARTZITE.defaultBlockState(), properties.mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.COW_BELL).requiresCorrectToolForDrops().strength(0.7F).sound(SoundType.NETHER_ORE)));
+    public static final Block QUARTZITE_SLAB = registerBlock("quartzite_slab", properties ->
+            new SlabBlock(properties.mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.COW_BELL).requiresCorrectToolForDrops().strength(0.7F).sound(SoundType.NETHER_ORE)));
+    public static final Block QUARTZITE_WALL = registerBlock("quartzite_wall", properties ->
+            new WallBlock(properties.mapColor(MapColor.QUARTZ)
+                    .instrument(NoteBlockInstrument.COW_BELL).requiresCorrectToolForDrops().strength(0.7F).sound(SoundType.NETHER_ORE)));
+
     public static final Block BRIMSTONE = registerBlock("brimstone", properties ->
             new Block(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(2.8F).sound(SoundType.CINNABAR)));

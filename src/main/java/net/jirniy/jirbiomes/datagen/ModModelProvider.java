@@ -79,6 +79,11 @@ public class ModModelProvider extends FabricModelProvider {
                 .stairs(ModBlocks.PACKED_STRAW_STAIRS)
                 .slab(ModBlocks.PACKED_STRAW_SLAB);
 
+        blockModelGenerators.family(ModBlocks.QUARTZITE)
+                .wall(ModBlocks.QUARTZITE_WALL)
+                .stairs(ModBlocks.QUARTZITE_STAIRS)
+                .slab(ModBlocks.QUARTZITE_SLAB);
+
         blockModelGenerators.family(ModBlocks.NETHERSTONE)
                 .wall(ModBlocks.NETHERSTONE_WALL)
                 .stairs(ModBlocks.NETHERSTONE_STAIRS)

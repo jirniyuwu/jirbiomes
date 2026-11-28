@@ -36,6 +36,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.SALT_BLOCK, ModBlocks.SALT_LAMP, ModBlocks.POLISHED_SALT, ModBlocks.POLISHED_TARR))
                 .add(ModBlocks.getKeys(ModBlocks.SOLID_TARR, ModBlocks.POLISHED_TARR, ModBlocks.TARR_BRICKS))
                 .add(ModBlocks.getKeys(ModBlocks.PACKED_LEAVES, ModBlocks.STRAW_BLOCK, ModBlocks.PACKED_STRAW))
+                .add(ModBlocks.getKey(ModBlocks.QUARTZITE))
                 .add(ModBlocks.getKey(ModBlocks.COCONUT_PLANT));
 
         tag(BlockTags.MINEABLE_WITH_SHOVEL)
@@ -75,7 +76,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.SALT_BRICKS, ModBlocks.SALT_BRICKS_STAIRS, ModBlocks.SALT_BRICKS_SLAB, ModBlocks.SALT_BRICKS_WALL))
                 .add(ModBlocks.getKeys(ModBlocks.SOLID_TARR, ModBlocks.SOLID_TARR_STAIRS, ModBlocks.SOLID_TARR_SLAB, ModBlocks.SOLID_TARR_WALL))
                 .add(ModBlocks.getKeys(ModBlocks.POLISHED_TARR, ModBlocks.POLISHED_TARR_STAIRS, ModBlocks.POLISHED_TARR_SLAB, ModBlocks.POLISHED_TARR_WALL))
-                .add(ModBlocks.getKeys(ModBlocks.TARR_BRICKS, ModBlocks.TARR_BRICKS_STAIRS, ModBlocks.TARR_BRICKS_SLAB, ModBlocks.TARR_BRICKS_WALL));
+                .add(ModBlocks.getKeys(ModBlocks.TARR_BRICKS, ModBlocks.TARR_BRICKS_STAIRS, ModBlocks.TARR_BRICKS_SLAB, ModBlocks.TARR_BRICKS_WALL))
+                .add(ModBlocks.getKeys(ModBlocks.QUARTZITE, ModBlocks.QUARTZITE_STAIRS, ModBlocks.QUARTZITE_SLAB, ModBlocks.QUARTZITE_WALL));
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .addOptionalTag(ModTags.Blocks.WOODEN_PLATFORMS)
                 .add(ModBlocks.getKey(ModBlocks.STRAW_BLOCK))
@@ -248,6 +250,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.NETHERSTONE_STAIRS, ModBlocks.POLISHED_NETHERSTONE_STAIRS, ModBlocks.NETHERSTONE_BRICKS_STAIRS))
                 .add(ModBlocks.getKeys(ModBlocks.SALT_BLOCK_STAIRS, ModBlocks.POLISHED_SALT_STAIRS, ModBlocks.SALT_BRICKS_STAIRS))
                 .add(ModBlocks.getKeys(ModBlocks.SOLID_TARR_STAIRS, ModBlocks.POLISHED_TARR_STAIRS, ModBlocks.TARR_BRICKS_STAIRS))
+                .add(ModBlocks.getKey(ModBlocks.QUARTZITE_STAIRS))
                 .add(ModBlocks.getKey(ModBlocks.SEASHELL_BRICKS_STAIRS));
         tag(BlockTags.SLABS)
                 .add(ModBlocks.getKey(ModBlocks.PACKED_STRAW_SLAB))
@@ -257,6 +260,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.NETHERSTONE_SLAB, ModBlocks.POLISHED_NETHERSTONE_SLAB, ModBlocks.NETHERSTONE_BRICKS_SLAB))
                 .add(ModBlocks.getKeys(ModBlocks.SALT_BLOCK_SLAB, ModBlocks.POLISHED_SALT_SLAB, ModBlocks.SALT_BRICKS_SLAB))
                 .add(ModBlocks.getKeys(ModBlocks.SOLID_TARR_SLAB, ModBlocks.POLISHED_TARR_SLAB, ModBlocks.TARR_BRICKS_SLAB))
+                .add(ModBlocks.getKey(ModBlocks.QUARTZITE_SLAB))
                 .add(ModBlocks.getKey(ModBlocks.SEASHELL_BRICKS_SLAB));
         tag(BlockTags.WALLS)
                 .add(ModBlocks.getKeys(ModBlocks.BRIMSTONE_BRICKS_WALL, ModBlocks.POLISHED_BRIMSTONE_WALL, ModBlocks.CRACKED_BRIMSTONE_BRICKS_WALL, ModBlocks.MOSSY_BRIMSTONE_BRICKS_WALL))
@@ -265,6 +269,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.NETHERSTONE_WALL, ModBlocks.POLISHED_NETHERSTONE_WALL, ModBlocks.NETHERSTONE_BRICKS_WALL))
                 .add(ModBlocks.getKeys(ModBlocks.SALT_BLOCK_WALL, ModBlocks.POLISHED_SALT_WALL, ModBlocks.SALT_BRICKS_WALL))
                 .add(ModBlocks.getKeys(ModBlocks.SOLID_TARR_WALL, ModBlocks.POLISHED_TARR_WALL, ModBlocks.TARR_BRICKS_WALL))
+                .add(ModBlocks.getKey(ModBlocks.QUARTZITE_WALL))
                 .add(ModBlocks.getKey(ModBlocks.SEASHELL_BRICKS_WALL));
 
         tag(BlockTags.BEE_ATTRACTIVE)

@@ -126,6 +126,11 @@
   "block.jirbiomes.packed_snow_bricks_stairs": "Ступеньки из плотно-снежного кирпича",
   "block.jirbiomes.packed_snow_bricks_wall": "Ограда из плотно-снежного кирпича",
 
+  "block.jirbiomes.quartzite": "Кварцит",
+  "block.jirbiomes.quartzite_slab": "Кварцитовая плита",
+  "block.jirbiomes.quartzite_stairs": "Кварцитовые ступеньки",
+  "block.jirbiomes.quartzite_wall": "Кварцитовая ограда",
+
   "block.jirbiomes.brimstone": "Серный камень",
   "block.jirbiomes.brimgrass_block": "Серно-каменный дёрн",
   "block.jirbiomes.brimstone_gold_ore": "Серная золотая руда",

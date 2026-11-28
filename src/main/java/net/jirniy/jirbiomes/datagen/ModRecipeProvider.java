@@ -530,6 +530,27 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("walls").save(output, "snow_bricks_wall");
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_SNOW_BRICKS_WALL, ModBlocks.PACKED_SNOW_BRICKS);
 
+                stairBuilder(ModBlocks.QUARTZITE_STAIRS, Ingredient.of(ModBlocks.QUARTZITE))
+                        .unlockedBy(getHasName(ModBlocks.QUARTZITE), has(ModBlocks.QUARTZITE))
+                        .group("stairs").save(output, "quartzite_stairs");
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZITE_STAIRS, ModBlocks.QUARTZITE);
+                slabBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZITE_SLAB, Ingredient.of(ModBlocks.QUARTZITE))
+                        .unlockedBy(getHasName(ModBlocks.QUARTZITE), has(ModBlocks.QUARTZITE))
+                        .group("slabs").save(output, "quartzite_slab");
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZITE_SLAB, ModBlocks.QUARTZITE, 2);
+                wallBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZITE_WALL, Ingredient.of(ModBlocks.QUARTZITE))
+                        .unlockedBy(getHasName(ModBlocks.QUARTZITE), has(ModBlocks.QUARTZITE))
+                        .group("walls").save(output, "quartzite_wall");
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZITE_WALL, ModBlocks.QUARTZITE);
+                bricksBuilder(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_BLOCK, Ingredient.of(ModBlocks.QUARTZITE))
+                        .unlockedBy(getHasName(ModBlocks.QUARTZITE), has(ModBlocks.QUARTZITE))
+                        .unlockedBy(getHasName(Blocks.QUARTZ_BLOCK), has(Blocks.QUARTZ_BLOCK))
+                        .group("polished").save(output, "quartz_block_from_quartzite");
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_BLOCK, ModBlocks.QUARTZITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_BRICKS, ModBlocks.QUARTZITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.SMOOTH_QUARTZ, ModBlocks.QUARTZITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_PILLAR, ModBlocks.QUARTZITE);
+
                 shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.IGNITED_BRIMSTONE, 4)
                         .requires(Blocks.MAGMA_BLOCK).requires(ModBlocks.BRIMSTONE)
                         .requires(ModBlocks.BRIMSTONE).requires(Blocks.MAGMA_BLOCK)

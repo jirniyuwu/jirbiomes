@@ -19,6 +19,7 @@ public class ModVillagerTrades {
     public static final ResourceKey<VillagerTrade> FARMER_3_EMERALD_PRICKLY_PEAR = createKey("farmer/3/emerald_prickly_pear");
 
     public static final ResourceKey<VillagerTrade> MASON_2_EMERALD_SALT = createKey("mason/2/emerald_salt");
+    public static final ResourceKey<VillagerTrade> MASON_3_QUARTZ_QUARTZITE = createKey("mason/3/quartz_quartize");
 
     public static final ResourceKey<VillagerTrade> SHEPHERD_2_COTTON_STRING = createKey("shepherd/2/cotton_string");
     public static final ResourceKey<VillagerTrade> SHEPHERD_5_COTTON_EMERALD = createKey("shepherd/5/cotton_emerald");
@@ -77,6 +78,12 @@ public class ModVillagerTrades {
                 new TradeCost(Items.EMERALD, 1),
                 new ItemStackTemplate(ModBlocks.SALT_BLOCK.asItem(), 16),
                 16, 8, 0.05F
+        ).build());
+        context.register(MASON_3_QUARTZ_QUARTZITE, VillagerTrade.builder(
+                new TradeCost(Items.QUARTZ, 16),
+                new TradeCost(Items.EMERALD, 1),
+                new ItemStackTemplate(ModBlocks.QUARTZITE.asItem(), 8),
+                16, 12, 0.05F
         ).build());
 
         context.register(SHEPHERD_2_COTTON_STRING, VillagerTrade.builder(

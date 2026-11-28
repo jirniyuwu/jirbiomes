@@ -181,6 +181,7 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.getKeys(ModBlocks.WETLAND, ModBlocks.COARSE_WETLAND, ModBlocks.ROOTED_WETLAND, ModBlocks.WET_GRASS_BLOCK))
                 .add(ModItems.getKeys(ModBlocks.DRIED_DIRT, ModBlocks.COARSE_DRIED_DIRT, ModBlocks.ROOTED_DRIED_DIRT, ModBlocks.DRIED_GRASS_BLOCK));
         tag(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_BOUNCY)
+                .add(ModItems.getKey(ModBlocks.QUARTZITE))
                 .add(ModItems.getKeys(ModBlocks.NETHERSTONE, ModBlocks.NETHERSTONE_BRICKS, ModBlocks.POLISHED_NETHERSTONE))
                 .add(ModItems.getKeys(ModBlocks.SALT_BLOCK, ModBlocks.SALT_BRICKS, ModBlocks.POLISHED_SALT))
                 .add(ModItems.getKeys(ModBlocks.SOLID_TARR, ModBlocks.TARR_BRICKS, ModBlocks.POLISHED_TARR))

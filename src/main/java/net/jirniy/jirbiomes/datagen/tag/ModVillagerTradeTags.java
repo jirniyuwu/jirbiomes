@@ -27,6 +27,8 @@ public class ModVillagerTradeTags extends FabricTagsProvider<VillagerTrade> {
 
         getOrCreateRawBuilder(VillagerTradeTags.MASON_LEVEL_2)
                 .add(TagEntry.element(ModVillagerTrades.MASON_2_EMERALD_SALT.identifier()));
+        getOrCreateRawBuilder(VillagerTradeTags.MASON_LEVEL_3)
+                .add(TagEntry.element(ModVillagerTrades.MASON_3_QUARTZ_QUARTZITE.identifier()));
 
         getOrCreateRawBuilder(VillagerTradeTags.SHEPHERD_LEVEL_2)
                 .add(TagEntry.element(ModVillagerTrades.SHEPHERD_2_COTTON_STRING.identifier()));

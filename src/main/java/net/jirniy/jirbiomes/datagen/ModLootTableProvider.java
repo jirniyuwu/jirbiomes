@@ -150,6 +150,11 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.PACKED_STRAW_STAIRS);
         add(ModBlocks.PACKED_STRAW_SLAB, this::createSlabItemTable);
 
+        dropSelf(ModBlocks.QUARTZITE);
+        dropSelf(ModBlocks.QUARTZITE_STAIRS);
+        add(ModBlocks.QUARTZITE_SLAB, this::createSlabItemTable);
+        dropSelf(ModBlocks.QUARTZITE_WALL);
+
         dropWhenSilkTouch(ModBlocks.POTENT_MAGMA_BLOCK);
         add(ModBlocks.BRIMGRASS_BLOCK, silkTouchOrElseDrop(ModBlocks.BRIMGRASS_BLOCK, ModBlocks.BRIMSTONE));
         dropWhenSilkTouch(ModBlocks.BRIMGRASS);
