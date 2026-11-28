@@ -119,5 +119,8 @@ public class ModBiomeModifications {
                 GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.POTENT_MAGMA_LAYER);
         BiomeModifications.addFeature(BiomeSelectors.foundInTheNether(),
                 GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacements.POTENT_MAGMA_ORE);
+
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.NETHER_WASTES, Biomes.CRIMSON_FOREST),
+                GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacements.QUARTZITE_NETHER_VEIN);
     }
 }

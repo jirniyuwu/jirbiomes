@@ -548,7 +548,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("polished").save(output, "quartz_block_from_quartzite");
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_BLOCK, ModBlocks.QUARTZITE);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_BRICKS, ModBlocks.QUARTZITE);
-                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.SMOOTH_QUARTZ, ModBlocks.QUARTZITE);
                 stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.QUARTZ_PILLAR, ModBlocks.QUARTZITE);
 
                 shapeless(RecipeCategory.BUILDING_BLOCKS, ModBlocks.IGNITED_BRIMSTONE, 4)

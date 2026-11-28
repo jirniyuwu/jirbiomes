@@ -412,6 +412,13 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_SAND))
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_RED_SAND));
 
+        tag(ModTags.Blocks.QUARTZITE_REPLACEABLE)
+                .add(ModBlocks.getKeys(Blocks.NETHERRACK, ModBlocks.NETHERSTONE))
+                .add(ModBlocks.getKeys(Blocks.NETHER_GOLD_ORE, Blocks.NETHER_QUARTZ_ORE))
+                .add(ModBlocks.getKeys(Blocks.GRAVEL, Blocks.MAGMA_BLOCK));
+        tag(ModTags.Blocks.QUARTZITE_CANNOT_REPLACE)
+                .addOptionalTag(BlockTags.FEATURES_CANNOT_REPLACE)
+                .addOptionalTag(BlockTags.AIR);
         tag(ModTags.Blocks.BRIMSTONE_GOLD_REPLACEABLE)
                 .add(ModBlocks.getKey(ModBlocks.BRIMSTONE))
                 .add(ModBlocks.getKey(ModBlocks.BRIMGRASS_BLOCK))

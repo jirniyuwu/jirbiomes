@@ -93,6 +93,7 @@ public class ModPlacements {
     public static final ResourceKey<PlacedFeature> TENEBRIS_CEILING_PLACED = registryKey("tenebris_ceiling");
     public static final ResourceKey<PlacedFeature> BRIMSTONE_GLOWSTONE = registryKey("glowstone_brimstone");
     public static final ResourceKey<PlacedFeature> BRIMSTONE_GLOWSTONE_EXTRA = registryKey("glowstone_brimstone_extra");
+    public static final ResourceKey<PlacedFeature> QUARTZITE_NETHER_VEIN = registryKey("nether_quartzite_vein");
 
     public static final ResourceKey<PlacedFeature> SALT_PLACED = registryKey("sea_salt");
     public static final ResourceKey<PlacedFeature> TARR_LAKE_PLACED = registryKey("tarr_lake");
@@ -500,6 +501,10 @@ public class ModPlacements {
                         BlockPredicate.allOf(BlockPredicate.ONLY_IN_AIR_PREDICATE, BlockPredicate.matchesBlocks(Direction.UP, ModBlocks.BRIMSTONE, ModBlocks.NETHERSTONE))
                 ), BiomeFilter.biome()
         );
+        register(context, QUARTZITE_NETHER_VEIN, configuredFeatures.getOrThrow(ModFeatures.QUARTZITE_NETHER_VEIN),
+                RarityFilter.onAverageOnceEvery(16), InSquarePlacement.spread(), BiomeFilter.biome(),
+                HeightRangePlacement.of(BiasedToBottomHeight.of(VerticalAnchor.aboveBottom(20), VerticalAnchor.aboveBottom(120), 2)),
+                BlockPredicateFilter.forPredicate(BlockPredicate.matchesBlocks(Blocks.NETHERRACK, ModBlocks.NETHERSTONE, Blocks.NETHER_QUARTZ_ORE)));
     }
 
     public static ResourceKey<PlacedFeature> registryKey(String name) {

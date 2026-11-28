@@ -37,6 +37,8 @@ public class ModTags {
         public static final TagKey<Block> SEA_URCHIN_SHIPWRECK_PLACEMENT = create("sea_urchin_shipwreck_placement");
         public static final TagKey<Block> BRIMSTONE_GOLD_REPLACEABLE = create("brimstone_gold_replaceable");
         public static final TagKey<Block> POTENT_MAGMA_ORE_REPLACEABLE = create("potent_magma_ore_replaceable");
+        public static final TagKey<Block> QUARTZITE_REPLACEABLE = create("quartzite_replaceable");
+        public static final TagKey<Block> QUARTZITE_CANNOT_REPLACE = create("quartzite_cannot_replace");
 
         public static final TagKey<Block> FALLING_STALACTITE_NO_DROP = create("falling_stalactite_without_drop");
 

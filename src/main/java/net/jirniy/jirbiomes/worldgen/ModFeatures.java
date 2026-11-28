@@ -27,6 +27,9 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.AttachFace;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.levelgen.GeodeBlockSettings;
+import net.minecraft.world.level.levelgen.GeodeCrackSettings;
+import net.minecraft.world.level.levelgen.GeodeLayerSettings;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.*;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
@@ -55,6 +58,7 @@ public class ModFeatures {
     public static final ResourceKey<Feature> BRIMSTONE_PATCH = registryKey("brimstone_patch");
     public static final ResourceKey<Feature> IGNITED_BRIMSTONE_PATCH = registryKey("ignited_brimstone_patch");
     public static final ResourceKey<Feature> GOLD_BRIMSTONE = registryKey("brimstone_gold");
+    public static final ResourceKey<Feature> QUARTZITE_NETHER_VEIN = registryKey("nether_quartzite_vein");
 
     public static final ResourceKey<Feature> ICE_TOP_LAYER = registryKey("ice_top_layer");
     public static final ResourceKey<Feature> ICICLE_CLUSTER = registryKey("icicle_cluster");
@@ -678,6 +682,31 @@ public class ModFeatures {
                 List.of(BlockReplacement.replace(new BlockMatchTest(ModBlocks.BRIMSTONE), ModBlocks.BRIMSTONE_GOLD_ORE.defaultBlockState()),
                         BlockReplacement.replace(new BlockMatchTest(ModBlocks.IGNITED_BRIMSTONE), ModBlocks.BRIMSTONE_GOLD_ORE.defaultBlockState())),
                 35, 0f));
+
+        BlockStateProvider quartziteAndQuartzOreProvider = RuleBasedStateProvider.ifTrueThenProvide(
+                BlockPredicate.matchesTag(ModTags.Blocks.QUARTZITE_REPLACEABLE),
+                new WeightedStateProvider(WeightedList.<BlockState>builder()
+                        .add(ModBlocks.QUARTZITE.defaultBlockState(), 2)
+                        .add(Blocks.NETHER_QUARTZ_ORE.defaultBlockState(), 1)));
+        context.register(QUARTZITE_NETHER_VEIN, new GeodeFeature(
+                new GeodeBlockSettings(Holder.direct(RuleBasedStateProvider.ifTrueThenProvide(
+                                BlockPredicate.matchesTag(ModTags.Blocks.QUARTZITE_REPLACEABLE),
+                                simpleState(ModBlocks.QUARTZITE))),
+                        Holder.direct(quartziteAndQuartzOreProvider),
+                        Holder.direct(quartziteAndQuartzOreProvider),
+                        Holder.direct(quartziteAndQuartzOreProvider),
+                        Holder.direct(RuleBasedStateProvider.ifTrueThenProvide(
+                                BlockPredicate.matchesTag(ModTags.Blocks.QUARTZITE_REPLACEABLE),
+                                simpleState(Blocks.NETHER_QUARTZ_ORE))),
+                        List.of(Blocks.NETHER_QUARTZ_ORE.defaultBlockState()),
+                        blocks.getOrThrow(ModTags.Blocks.QUARTZITE_CANNOT_REPLACE),
+                        blocks.getOrThrow(BlockTags.GEODE_INVALID_BLOCKS)
+                    ),
+                new GeodeLayerSettings(0.3, 0.6, 1.1, 1.4),
+                new GeodeCrackSettings(0, 0, 0),
+                0.35, 0, false,
+                UniformInt.of(5, 7), UniformInt.of(2, 4), UniformInt.of(2, 3),
+                -16, 16, 0.18, 1));
     }
 
     public static ResourceKey<Feature> registryKey(String name) {
