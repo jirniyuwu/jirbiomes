@@ -461,43 +461,43 @@ public class ModBlocks {
                     .strength(0.8f).mapColor(MapColor.PODZOL).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block SPRUCE_PLATFORM = registerBlock("spruce_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.COLOR_BROWN).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block BIRCH_PLATFORM = registerBlock("birch_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.QUARTZ).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block JUNGLE_PLATFORM = registerBlock("jungle_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.PODZOL).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block ACACIA_PLATFORM = registerBlock("acacia_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.STONE).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block CHERRY_PLATFORM = registerBlock("cherry_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.CHERRY_WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.CHERRY_WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.TERRACOTTA_GRAY).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block DARK_OAK_PLATFORM = registerBlock("dark_oak_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.COLOR_BROWN).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block PALE_OAK_PLATFORM = registerBlock("pale_oak_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.STONE).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block MANGROVE_PLATFORM = registerBlock("mangrove_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.PODZOL).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block POPLAR_PLATFORM = registerBlock("poplar_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.PODZOL).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block BAMBOO_PLATFORM = registerBlock("bamboo_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.BAMBOO_WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.BAMBOO_WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.PLANT).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
 
@@ -547,7 +547,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.POPPED).noOcclusion()),
             new Item.Properties().cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_ITEMS_LARGE));
     public static final Block TAXITE_PLATFORM = registerBlock("taxite_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.NETHER_WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.NETHER_WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
 
@@ -639,7 +639,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.POPPED).noOcclusion()),
             new Item.Properties().cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_ITEMS_LARGE));
     public static final Block GINKGO_PLATFORM = registerBlock("ginkgo_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
 
@@ -734,7 +734,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.POPPED).noOcclusion()),
             new Item.Properties().cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_ITEMS_LARGE));
     public static final Block PALM_PLATFORM = registerBlock("palm_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
 
