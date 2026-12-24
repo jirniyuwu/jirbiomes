@@ -143,6 +143,15 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_SAND))
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_RED_SAND));
 
+        tag(BlockTags.WASHED_AWAY_BY_FLUIDS)
+                .add(ModBlocks.getKeys(ModBlocks.SMALL_BARREL_CACTUS, ModBlocks.LARGE_BARREL_CACTUS, ModBlocks.PRICKLY_PEAR_SEED))
+                .add(ModBlocks.getKeys(ModBlocks.SMALL_MUSHROOMS, ModBlocks.HANGING_MUSHROOMS))
+                .add(ModBlocks.getKeys(ModBlocks.LOTUS_FLOWER, ModBlocks.FROZEN_GRASS, ModBlocks.GRASS_GROWTHS, ModBlocks.SNOWY_BUSH))
+                .add(ModBlocks.getKeys(ModBlocks.APPLE_OAK_SAPLING, ModBlocks.APPLE_CROP))
+                .add(ModBlocks.getKeys(ModBlocks.WILD_COTTON, ModBlocks.COTTON_CROP))
+                .add(ModBlocks.getKeys(ModBlocks.TENEBRIS_SAPLING, ModBlocks.TENEBRIS_LEAVES, ModBlocks.BRIMGRASS))
+                .add(ModBlocks.getKeys(ModBlocks.PROTOTAXITE_SAPLING, ModBlocks.GINKGO_SAPLING, ModBlocks.PALM_SAPLING));
+
         tag(ModTags.Blocks.GINKGO_LOGS)
                 .add(ModBlocks.getKeys(ModBlocks.GINKGO_LOG, ModBlocks.STRIPPED_GINKGO_LOG))
                 .add(ModBlocks.getKeys(ModBlocks.GINKGO_WOOD, ModBlocks.STRIPPED_GINKGO_WOOD));
@@ -299,8 +308,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getKeys(ModBlocks.SAND_SHELLS, ModBlocks.RED_SAND_SHELLS))
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_SAND))
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_RED_SAND));
-            tag(BlockTags.CONVERTIBLE_TO_MUD)
-                .add(ModBlocks.getKeys(ModBlocks.WETLAND, ModBlocks.COARSE_WETLAND, ModBlocks.ROOTED_WETLAND));
+        tag(BlockTags.CONVERTIBLE_TO_MUD)
+             .add(ModBlocks.getKeys(ModBlocks.WETLAND, ModBlocks.COARSE_WETLAND, ModBlocks.ROOTED_WETLAND));
         tag(BlockTags.SUPPORTS_BIG_DRIPLEAF)
                 .addOptionalTag(ModTags.Blocks.WET_DIRT)
                 .add(ModBlocks.getKey(ModBlocks.ROOTED_MUD));
