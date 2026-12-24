@@ -31,6 +31,7 @@ public class ModTags {
         public static final TagKey<Block> PROTOTAXITE_ROOTS_REPLACEABLE = create("prototaxite_roots_replaceable");
         public static final TagKey<Block> SUPPORTS_ICE_VEGETATION = create("supports_ice_vegetation");
         public static final TagKey<Block> SUPPORTS_SNOWLOGGABLE_VEGETATION = create("supports_snowloggable_vegetation");
+        public static final TagKey<Block> SUPPORTS_GRASS_GROWTHS = create("supports_grass_growths");
         public static final TagKey<Block> ALGAE_SURVIVES_UNDER = create("algae_survives_under");
         public static final TagKey<Block> HANGING_MUSHROOM_CANNOT_GENERATE_UNDER = create("hanging_mushroom_cannot_generate_under");
 

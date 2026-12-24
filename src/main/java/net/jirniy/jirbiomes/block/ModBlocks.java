@@ -109,6 +109,9 @@ public class ModBlocks {
     public static final Block SNOWY_BUSH = registerBlock("snowy_bush", properties ->
             new SnowloggableVegetationBlock(ModTags.Blocks.SUPPORTS_SNOWLOGGABLE_VEGETATION, properties.instabreak().mapColor(MapColor.SNOW)
                     .randomTicks().replaceable().noOcclusion().ignitedByLava().pushReaction(PushReaction.POPPED).sound(SoundType.SNOW)));
+    public static final Block GRASS_GROWTHS = registerBlock("grass_growths", properties ->
+            new GrassGrowthBlock(ModTags.Blocks.SUPPORTS_GRASS_GROWTHS, properties.instabreak().replaceable().offsetType(BlockBehaviour.OffsetType.XYZ)
+                    .noOcclusion().noCollision().ignitedByLava().pushReaction(PushReaction.POPPED).sound(SoundType.GRASS)));
 
     public static final Block SHARP_RIBS = registerBlock("sharp_ribs", properties ->
             new RibsBlock(properties.instabreak().mapColor(MapColor.QUARTZ).noCollision().noOcclusion().replaceable()
@@ -454,7 +457,7 @@ public class ModBlocks {
                     .offsetType(BlockBehaviour.OffsetType.XYZ).pushReaction(PushReaction.POPPED)));
 
     public static final Block OAK_PLATFORM = registerBlock("oak_platform", properties ->
-            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED)
+            new PlatformBlock(properties.sound(SoundType.WOOD).pushReaction(PushReaction.POPPED).noOcclusion()
                     .strength(0.8f).mapColor(MapColor.PODZOL).ignitedByLava()),
             new Item.Properties().cookingFuel(ModContextIntProviders.COOKING_TIME_WOOD_PLATFORMS));
     public static final Block SPRUCE_PLATFORM = registerBlock("spruce_platform", properties ->

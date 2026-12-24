@@ -289,6 +289,11 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(ModTags.Blocks.SUPPORTS_SNOWLOGGABLE_VEGETATION)
                 .addOptionalTag(BlockTags.SUPPORTS_VEGETATION)
                 .add(ModBlocks.getKey(Blocks.SNOW_BLOCK));
+        tag(ModTags.Blocks.SUPPORTS_GRASS_GROWTHS)
+                .addOptionalTag(BlockTags.SUPPORTS_VEGETATION)
+                .add(ModBlocks.getKey(Blocks.MOSSY_COBBLESTONE))
+                .add(ModBlocks.getKey(Blocks.MOSSY_STONE_BRICKS))
+                .add(ModBlocks.getKey(Blocks.INFESTED_MOSSY_STONE_BRICKS));
 
         tag(BlockTags.SAND)
                 .add(ModBlocks.getKeys(ModBlocks.SAND_SHELLS, ModBlocks.RED_SAND_SHELLS))

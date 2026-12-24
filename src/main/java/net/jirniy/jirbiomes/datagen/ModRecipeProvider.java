@@ -483,6 +483,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(Items.BUSH)
                         .unlockedBy(getHasName(ModBlocks.SNOWY_BUSH), has(ModBlocks.SNOWY_BUSH))
                         .save(output, "snowy_bush");
+                shapeless(RecipeCategory.DECORATIONS, ModBlocks.GRASS_GROWTHS, 4)
+                        .requires(Blocks.SHORT_GRASS)
+                        .unlockedBy(getHasName(ModBlocks.GRASS_GROWTHS), has(ModBlocks.GRASS_GROWTHS))
+                        .group("grass_growths").save(output, "grass_growths_from_short_grass");
+                shapeless(RecipeCategory.DECORATIONS, ModBlocks.GRASS_GROWTHS, 8)
+                        .requires(Blocks.TALL_GRASS)
+                        .unlockedBy(getHasName(ModBlocks.GRASS_GROWTHS), has(ModBlocks.GRASS_GROWTHS))
+                        .group("grass_growths").save(output, "grass_growths_from_tall_grass");
                 shapeless(RecipeCategory.MISC, ModBlocks.FROZEN_GRASS)
                         .requires(Blocks.ICE).requires(ModTags.Items.FROZEN_GRASS_CRAFTABLE)
                         .unlockedBy(getHasName(ModBlocks.FROZEN_GRASS), has(ModBlocks.FROZEN_GRASS))

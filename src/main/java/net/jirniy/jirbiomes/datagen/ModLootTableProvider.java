@@ -131,6 +131,7 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.POLISHED_FROST_SLAB, this::createSlabItemTable);
         dropSelf(ModBlocks.POLISHED_FROST_WALL);
 
+        add(ModBlocks.GRASS_GROWTHS, this::createShearsOrSilkTouchOnlyDrop);
         dropWhenSilkTouch(ModBlocks.FROZEN_GRASS);
         add(ModBlocks.SNOWY_BUSH, this::createShearsOrSilkTouchOnlyDrop);
         dropPottedContents(ModBlocks.POTTED_FROZEN_GRASS);
