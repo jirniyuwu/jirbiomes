@@ -27,6 +27,22 @@ public class ModBiomeModifications {
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.SAVANNA_PLATEAU),
                 GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GINKGO_TREE_BONUS_PLACED);
 
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.LUSH_CAVES, Biomes.SWAMP, Biomes.RIVER,
+                        Biomes.TAIGA, Biomes.OLD_GROWTH_PINE_TAIGA, Biomes.OLD_GROWTH_SPRUCE_TAIGA),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.MANGROVE_SWAMP),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_RARE_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.tag(ConventionalBiomeTags.IS_PLAINS),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_FOREST),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_JUNGLE),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_SAVANNA),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_RARE_PLACED);
+        BiomeModifications.addFeature(BiomeSelectors.tag(ConventionalBiomeTags.IS_DESERT),
+                GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.GRASS_GROWTHS_RARE_PLACED);
+
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_SAVANNA),
                 GenerationStep.Decoration.VEGETAL_DECORATION, ModPlacements.DRIED_GRASS_PATCH_PLACED);
         BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.WOODED_BADLANDS),

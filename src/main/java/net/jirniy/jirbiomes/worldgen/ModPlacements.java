@@ -55,6 +55,8 @@ public class ModPlacements {
     public static final ResourceKey<PlacedFeature> LOTUS_PLACED = registryKey("lotus_placed");
     public static final ResourceKey<PlacedFeature> LOTUS_RARE_PLACED = registryKey("lotus_rare_placed");
     public static final ResourceKey<PlacedFeature> LOTUS_PROTOTAXITE_FOREST_PLACED = registryKey("lotus_prototaxite_forest");
+    public static final ResourceKey<PlacedFeature> GRASS_GROWTHS_PLACED = registryKey("grass_growths");
+    public static final ResourceKey<PlacedFeature> GRASS_GROWTHS_RARE_PLACED = registryKey("grass_growths_rare");
     public static final ResourceKey<PlacedFeature> FROZEN_GRASS_PLACED = registryKey("frozen_grass");
     public static final ResourceKey<PlacedFeature> SNOWY_BUSH_PLACED = registryKey("snowy_bush");
     public static final ResourceKey<PlacedFeature> SHARP_RIBS_SOUL_SAND_PLACED = registryKey("sharp_ribs_soul_sand");
@@ -248,6 +250,18 @@ public class ModPlacements {
                 OffsetPlacement.vertical(ConstantInt.of(-1)), BiomeFilter.biome(),
                 BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.matchesFluids(Fluids.WATER),
                         BlockPredicate.matchesTag(Direction.UP, BlockTags.AIR))));
+        register(context, GRASS_GROWTHS_RARE_PLACED, configuredFeatures.getOrThrow(ModFeatures.GRASS_GROWTHS),
+                NoiseThresholdCountPlacement.of(-0.1f, 2, 1), InSquarePlacement.spread(),
+                BiomeFilter.biome(), CountPlacement.of(12), OffsetPlacement.ofTriangle(9, 3), PlacementUtils.HEIGHTMAP_NO_LEAVES,
+                BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.ONLY_IN_AIR_PREDICATE,
+                        BlockPredicate.matchesTag(Direction.DOWN,
+                                ModTags.Blocks.SUPPORTS_GRASS_GROWTHS))));
+        register(context, GRASS_GROWTHS_PLACED, configuredFeatures.getOrThrow(ModFeatures.GRASS_GROWTHS),
+                CountPlacement.of(900), PlacementUtils.FULL_RANGE, InSquarePlacement.spread(), BiomeFilter.biome(),
+                CountPlacement.of(26), OffsetPlacement.ofTriangle(7, 3),
+                BlockPredicateFilter.forPredicate(BlockPredicate.allOf(BlockPredicate.ONLY_IN_AIR_PREDICATE,
+                        BlockPredicate.matchesTag(Direction.DOWN,
+                                ModTags.Blocks.SUPPORTS_GRASS_GROWTHS))));
         register(context, FROZEN_GRASS_PLACED, configuredFeatures.getOrThrow(ModFeatures.FROZEN_GRASS),
                 CountPlacement.of(40), OffsetPlacement.ofTriangle(7, 3),
                 InSquarePlacement.spread(), BiomeFilter.biome(), CountPlacement.of(14), PlacementUtils.FULL_RANGE,

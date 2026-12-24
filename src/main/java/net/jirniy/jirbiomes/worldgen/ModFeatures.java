@@ -106,6 +106,7 @@ public class ModFeatures {
     public static final ResourceKey<Feature> LOTUS_FLOWER = registryKey("lotus_flower");
     public static final ResourceKey<Feature> ALGAE = registryKey("algae");
     public static final ResourceKey<Feature> ALGAE_PATCH = registryKey("algae_patch");
+    public static final ResourceKey<Feature> GRASS_GROWTHS = registryKey("grass_growths");
     public static final ResourceKey<Feature> FROZEN_GRASS = registryKey("frozen_grass");
     public static final ResourceKey<Feature> SNOWY_BUSH = registryKey("snowy_bush");
     public static final ResourceKey<Feature> SHARP_RIBS = registryKey("sharp_ribs");
@@ -599,6 +600,7 @@ public class ModFeatures {
         context.register(CATTAIL, new SimpleBlockFeature(simpleState(ModBlocks.CATTAIL)));
         context.register(FROZEN_GRASS, new SimpleBlockFeature(simpleState(ModBlocks.FROZEN_GRASS)));
         context.register(WILD_COTTON, new SimpleBlockFeature(simpleState(ModBlocks.WILD_COTTON)));
+        context.register(GRASS_GROWTHS, new SimpleBlockFeature(simpleState(ModBlocks.GRASS_GROWTHS)));
         context.register(SNOWY_BUSH, new SimpleBlockFeature(simpleStateHolder(
                 ModBlocks.SNOWY_BUSH.defaultBlockState().setValue(SnowloggableVegetationBlock.SNOWLOGGED_LAYERS, 1)), true));
         context.register(SEA_URCHIN, new SimpleBlockFeature(simpleState(
